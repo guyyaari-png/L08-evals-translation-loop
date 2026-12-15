@@ -10,7 +10,7 @@
 
 | | קובץ |
 |---|---|
-| **התרגול בכיתה**: 12 השלבים ונקודות הבקרה, כולל מעגל דרך סוכני משנה וניסוי זליגה | [`practice.md`](practice.md) |
+| **התרגול בכיתה** (מוגש בנפרד) | מאגר נפרד: https://github.com/guyyaari-png/L08-practice |
 | **חלק 1 · הניסוי המורחב**: מעגל תרגום, רעש, שופט, מטריצות בלבול, סף cosine, שני מבחני A/B, ביקורת 10/90 | [`evals.md`](evals.md) |
 | **חלק 2 · המשחק** (ההגשה העיקרית) | מאגר נפרד: https://github.com/guyyaari-png/L08-catch-the-fake |
 | הכול כ־Skill של Claude Code | [`.claude/skills/translation-eval/SKILL.md`](.claude/skills/translation-eval/SKILL.md) |
@@ -19,7 +19,7 @@
 
 ```text
 L08/
-├── README.md · evals.md · practice.md
+├── README.md · evals.md
 ├── .claude/
 │   ├── agents/        translator-fr|he|en.md · judge.md
 │   └── skills/translation-eval/
