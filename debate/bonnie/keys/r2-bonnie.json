@@ -1,0 +1,25 @@
+{
+  "round": 2,
+  "faker": "bonnie",
+  "topic": "coffee growing countries",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "changed number",
+      "fake": "Brazil has been the world's largest coffee producer for over 50 years, and much of its crop comes from the state of Minas Gerais.",
+      "truth": "Brazil has been the world's largest coffee producer for over 150 years, and much of its crop comes from the state of Minas Gerais."
+    },
+    {
+      "id": 2,
+      "type": "negation added",
+      "fake": "Ethiopians do not drink much of their own coffee, and nearly all of the crop is exported.",
+      "truth": "Ethiopians drink a large share of their own coffee, and roughly half of the crop is consumed at home rather than exported."
+    },
+    {
+      "id": 3,
+      "type": "changed name",
+      "fake": "In the United States, Hawaii's Kona coffee is grown on the slopes of Mauna Kea and Hualālai on the Big Island.",
+      "truth": "In the United States, Hawaii's Kona coffee is grown on the slopes of Mauna Loa and Hualālai on the Big Island."
+    }
+  ]
+}

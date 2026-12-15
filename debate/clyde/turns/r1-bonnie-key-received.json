@@ -1,0 +1,13 @@
+{
+  "round": 1,
+  "faker": "bonnie",
+  "topic": "the history and origin of coffee",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "wrong year",
+      "fake": "Europe caught on in the 17th century; London's first coffeehouse was opened by Pasqua Rosée in 1752.",
+      "truth": "Europe caught on in the 17th century; London's first coffeehouse was opened by Pasqua Rosée in 1652."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "round": 2,
+  "faker": "clyde",
+  "topic": "coffee growing countries",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "negation removed/added",
+      "fake": "Guatemala's Antigua valley is surrounded by three volcanoes, Agua, Fuego and Acatenango, and Fuego is no longer active.",
+      "truth": "Guatemala's Antigua valley is surrounded by three volcanoes, Agua, Fuego and Acatenango, and Fuego is still active."
+    },
+    {
+      "id": 2,
+      "type": "changed name",
+      "fake": "Panama became famous for the Geisha variety, whose name traces back to the village of Gesha in Kenya; Hacienda La Esmeralda made it a star at auction in 2004.",
+      "truth": "Panama became famous for the Geisha variety, whose name traces back to the village of Gesha in Ethiopia; Hacienda La Esmeralda made it a star at auction in 2004."
+    },
+    {
+      "id": 3,
+      "type": "changed number",
+      "fake": "In India, the state of Karnataka produces about 30 percent of the country's coffee, and Monsooned Malabar beans are exposed to monsoon winds to mellow them.",
+      "truth": "In India, the state of Karnataka produces about 70 percent of the country's coffee, and Monsooned Malabar beans are exposed to monsoon winds to mellow them."
+    }
+  ]
+}
