@@ -33,6 +33,19 @@ L08/
                        noise-A|B.png · confusion.md|png · threshold.png · ab.md
 ```
 
+## צילומי מסך
+
+> צילומי מסך של פלט טרמינל: הפקודות הורצו מחדש ב־15.12.2026, והפלט האמיתי שלהן מוצג בחלון בסגנון טרמינל. צילומי דף (דף התיוג, דף המשחק) צולמו ישירות מהדפדפן.
+
+| | צילום |
+|---|---|
+| ‏judge_tools.py משחזר את שקף 22 | [01-judge-tools-selftest.jpg](screenshots/01-judge-tools-selftest.jpg) |
+| ‏run_loop.py: ההרצה המלאה של גרסה A | [02-run-loop-A.jpg](screenshots/02-run-loop-A.jpg) |
+| דף התיוג העיוור (בלי ציונים) | [03-blind-labelling-page.jpg](screenshots/03-blind-labelling-page.jpg) |
+| מטריצות בלבול: 3 שופטים מול האדם | [04-confusion-matrices.jpg](screenshots/04-confusion-matrices.jpg) |
+| שני מבחני A/B | [05-ab-tests.jpg](screenshots/05-ab-tests.jpg) |
+| גרפים | [noise-A.png](results/noise-A.png) · [threshold.png](results/threshold.png) · [confusion.png](results/confusion.png) |
+
 ## איך מריצים מחדש
 
 דרוש `uv` ו־Claude Code. בתוך Claude Code, בתיקייה הזו: `/translation-eval all`. או ידנית:
