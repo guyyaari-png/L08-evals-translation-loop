@@ -1,3 +1,0 @@
-r1 turn1 bonnie keyhash: 864910ce73dc2c9c96b32f7443d44e72a68f5702b0575ac8cab397a36bea7549
-r2 turn3 bonnie keyhash: 777a5981e0bda0a2bd3c1fa85fcd11d64d0a9991517c4bd9707455a17bf6a9b1
-r3 turn5 bonnie keyhash: 1a7f0359cae014d3ea4d69350e0a7c3ea116e753c34e26203e3bd3ff04a89d8a
